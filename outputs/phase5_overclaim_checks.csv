@@ -1,0 +1,8 @@
+Validation_Question,Assessment
+1. Separating attack types/protocols only?,No — single scenario (DrDoS_NTP); clusters separate intensity & gradient regimes (15 pps to 168k pps).
+2. Driven by one large-scale feature?,No — log1p + StandardScaler equalizes feature variance (std = 1.0026 across all 14 TPS features).
+3. Onset and decline distinguishable?,"Yes for sharp transitions: Cluster 3 (+168.6k pps) vs Cluster 0 (-77.4k pps mean). Without gradients, onset merges into peak."
+4. Recovery supported by post-attack benign data?,No — low-rate DrDoS_NTP persists through 10:51:39; pure Recovery is explicitly NOT claimed.
+5. Metrics calculated on the same matrix?,"Yes — Silhouette & DBI computed on tps_features_scaled (190 x 14) for Ward, Average, and K-Means."
+6. Labels excluded from clustering?,"Yes — Label, Timestamp, IPs, ports, and Flow ID were strictly excluded from tps_features_scaled."
+7. Stable under modest parameter change?,"Evaluated — Average linkage (Sil=0.4293) and 10s windows (Sil=0.3253, 563 windows) preserve burst vs background separation."

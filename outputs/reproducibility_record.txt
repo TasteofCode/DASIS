@@ -1,0 +1,14 @@
+Dataset: CIC-DDoS2019 (https://www.unb.ca/cic/datasets/ddos-2019.html)
+Files used: data/DrDoS_NTP.csv
+Timestamp column:  Timestamp
+Window width: 30 seconds
+Number of windows: 190
+Feature list (14): ['flow_count', 'packet_total', 'byte_total', 'packets_per_second', 'bytes_per_second', 'packet_rate_mean', 'byte_rate_mean', 'packet_length_mean', 'packet_length_std', 'duration_median', 'iat_mean', 'd_packets_per_second', 'd_bytes_per_second', 'd_flow_count']
+Transform: log1p on nonnegative count/rate/size/duration features; raw signed gradients
+Scaler: StandardScaler
+Linkage: ward
+Distance: euclidean
+Cluster count: 7
+Metrics (Ward, k=7): Silhouette=0.4659, DBI=0.6466
+Random seed / sampling rule: 42 (full 94.5-min capture aggregated into 190 x 30s windows; no row sampling)
+Python and package versions: Python 3.13.5, pandas 3.1.1, numpy 2.5.5, sklearn 1.9.1, scipy 1.18.1, matplotlib 3.11.2

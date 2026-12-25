@@ -1,0 +1,2 @@
+filename,file_size_mb,rows,columns,timestamp_col,label_col,ts_min,ts_max,parse_failures,benign_flows,attack_flows,windows_30s,benign_only_windows_30s
+data/DrDoS_NTP.csv,615.13,1217007,88, Timestamp, Label,2018-12-01 09:17:11.183810,2018-12-01 10:51:39.778786,0,14365,1202642,190,1

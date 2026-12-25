@@ -1,0 +1,17 @@
+ID,Test,Passed,Status
+A01,Dataset loads without silent failure,True,PASS
+A02,Timestamp audit reported,True,PASS
+A03,Chronological order preserved,True,PASS
+A04,Label isolation from TPS matrix,True,PASS
+A05,Numeric validity (no NaN/Inf),True,PASS
+A06,Window aggregation (1 row = 1 interval),True,PASS
+A07,TPS traceability documented,True,PASS
+A08,Agglomerative clustering completes,True,PASS
+A09,Dendrogram generated,True,PASS
+A10,Cluster profiles measurable,True,PASS
+A11,Evidence-based interpretation & uncertain states,True,PASS
+A12,Valid internal metrics reported,True,PASS
+A13,External validation policy respected,True,PASS
+A14,Visual output readable (Temporal Phase Atlas),True,PASS
+A15,Reproducibility record saved,True,PASS
+A16,No unsupported lifecycle/production claims,True,PASS

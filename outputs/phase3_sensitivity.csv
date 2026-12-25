@@ -1,0 +1,7 @@
+linkage,window_sec,k,silhouette,davies_bouldin,min_cluster_size,windows
+average,30,3,0.7238,0.1777,1,
+average,30,4,0.5354,0.5154,1,
+average,30,5,0.5253,0.5602,1,
+average,30,6,0.4695,0.5205,1,
+average,30,7,0.4293,0.5121,1,
+ward,10,7,0.3253,0.7858,1,563.0
